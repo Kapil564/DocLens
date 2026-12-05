@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "dataset_name": "nimbuscloud-docs-golden-v1",
+    "total_queries": 56,
+    "generated_notice": "All queries below are synthetically generated (generated=true, reviewed=false) and marked for human review.",
+    "categories": {
+      "exact_term": 10,
+      "error_code": 10,
+      "paraphrase": 12,
+      "typo": 8,
+      "multi_page": 10,
+      "unanswerable": 6
+    }
+  },
+  "queries": [
+    {"id": "q01", "query": "nb_live_ API key prefix", "category": "exact_term", "expected_doc_ids": ["auth/api-keys", "getting-started/quickstart"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q02", "query": "X-Nimbus-Signature HMAC-SHA256", "category": "exact_term", "expected_doc_ids": ["webhooks/overview-signatures"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q03", "query": "Idempotency-Key header 24 hours", "category": "exact_term", "expected_doc_ids": ["api/pagination-idempotency"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q04", "query": "nimbus doctor TLS DNS", "category": "exact_term", "expected_doc_ids": ["getting-started/quickstart", "cli/nimbus-cli"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q05", "query": "code_challenge_method S256 PKCE", "category": "exact_term", "expected_doc_ids": ["auth/oauth2-sso"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q06", "query": "Surrogate-Key cache purge", "category": "exact_term", "expected_doc_ids": ["caching/edge-cache"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q07", "query": "Last-Event-ID keepalive SSE", "category": "exact_term", "expected_doc_ids": ["api/streaming-sse"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q08", "query": "nimbus_webhook_dlq_depth Prometheus", "category": "exact_term", "expected_doc_ids": ["observability/request-tracing"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q09", "query": "_nimbus-verify TXT record CNAME", "category": "exact_term", "expected_doc_ids": ["networking/custom-domains-mtls"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q10", "query": "X-API-Token deprecated header v1", "category": "exact_term", "expected_doc_ids": ["api/v1-legacy-auth", "migrations/v1-to-v2"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+
+    {"id": "q11", "query": "ERR_TOKEN_401", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "auth/api-keys"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q12", "query": "ERR_AUTH_403 insufficient permissions", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "auth/api-keys"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q13", "query": "ERR_SSO_403 SAML clock skew", "category": "error_code", "expected_doc_ids": ["errors/error-codes"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q14", "query": "ERR_QUOTA_402 hard spend cap", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "billing/plans-invoices"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q15", "query": "ERR_IDEMPOTENCY_409 payload mismatch", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "api/pagination-idempotency"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q16", "query": "ERR_SYNC_409 optimistic lock conflict", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "migrations/v1-to-v2"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q17", "query": "ERR_RATE_429 Retry-After", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "api/rate-limits"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q18", "query": "ERR_WEBHOOK_502 timeout", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "webhooks/overview-signatures"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q19", "query": "ERR_EDGE_504 gateway deadline exceeded", "category": "error_code", "expected_doc_ids": ["errors/error-codes", "observability/request-tracing"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q20", "query": "HTTP 402 billing quota exhausted", "category": "error_code", "expected_doc_ids": ["billing/plans-invoices", "errors/error-codes"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+
+    {"id": "q21", "query": "How do I swap API credentials without dropping live traffic?", "category": "paraphrase", "expected_doc_ids": ["auth/api-keys"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q22", "query": "What happens if someone tries to reuse an old OAuth refresh token?", "category": "paraphrase", "expected_doc_ids": ["auth/oauth2-sso"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q23", "query": "Which European endpoint keeps data inside the EU for GDPR?", "category": "paraphrase", "expected_doc_ids": ["getting-started/environments"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q24", "query": "How long do I have to pay a failed invoice before writes stop?", "category": "paraphrase", "expected_doc_ids": ["billing/plans-invoices"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q25", "query": "How can I roll back a broken release to the previous version quickly?", "category": "paraphrase", "expected_doc_ids": ["deployments/zero-downtime"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q26", "query": "How do I recover a managed database to an exact timestamp?", "category": "paraphrase", "expected_doc_ids": ["storage/postgres-backups"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q27", "query": "How should my app handle being throttled by the API?", "category": "paraphrase", "expected_doc_ids": ["api/rate-limits"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q28", "query": "Can I connect my own AWS KMS encryption keys for compliance?", "category": "paraphrase", "expected_doc_ids": ["security/compliance-encryption"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q29", "query": "How do I require client TLS certificates at the edge?", "category": "paraphrase", "expected_doc_ids": ["networking/custom-domains-mtls"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q30", "query": "How can we manage webhooks and roles using infrastructure as code?", "category": "paraphrase", "expected_doc_ids": ["devops/terraform-provider"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q31", "query": "What should an admin do if a live production API key leaks on GitHub?", "category": "paraphrase", "expected_doc_ids": ["internal/admin-incident-runbook"], "roles": ["public", "admin"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q32", "query": "How can tier-2 support temporarily extend a customer quota?", "category": "paraphrase", "expected_doc_ids": ["internal/support-escalation"], "roles": ["public", "support"], "split": "held_out", "generated": true, "reviewed": false},
+
+    {"id": "q33", "query": "authetication api key rotaton", "category": "typo", "expected_doc_ids": ["auth/api-keys"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q34", "query": "webhok signautre verification hmac", "category": "typo", "expected_doc_ids": ["webhooks/overview-signatures"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q35", "query": "idempotncy key curser paginaton", "category": "typo", "expected_doc_ids": ["api/pagination-idempotency"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q36", "query": "zero downtme blue gren deploymnt", "category": "typo", "expected_doc_ids": ["deployments/zero-downtime"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q37", "query": "promethus metrcs request tracing", "category": "typo", "expected_doc_ids": ["observability/request-tracing"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q38", "query": "postgre backups point in tme recovery", "category": "typo", "expected_doc_ids": ["storage/postgres-backups"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q39", "query": "teraform providr region config", "category": "typo", "expected_doc_ids": ["devops/terraform-provider"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q40", "query": "cach invalidaton surrogate key", "category": "typo", "expected_doc_ids": ["caching/edge-cache"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+
+    {"id": "q41", "query": "How do RBAC deny rules interact with custom roles and SAML group mapping?", "category": "multi_page", "expected_doc_ids": ["auth/rbac", "auth/oauth2-sso"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q42", "query": "How do Python and TypeScript SDKs handle installation, retries, and idempotency?", "category": "multi_page", "expected_doc_ids": ["sdk/python-sdk", "sdk/typescript-sdk", "getting-started/quickstart"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q43", "query": "What changed between API v1 and v2 for auth headers, pagination, and webhooks?", "category": "multi_page", "expected_doc_ids": ["migrations/v1-to-v2", "api/v1-legacy-auth"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q44", "query": "How do I replay failed webhook events from the Dead Letter Queue?", "category": "multi_page", "expected_doc_ids": ["webhooks/overview-signatures", "cli/nimbus-cli"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q45", "query": "How do sandbox limits differ from production for rate limits and backups?", "category": "multi_page", "expected_doc_ids": ["getting-started/environments", "api/rate-limits", "storage/postgres-backups"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q46", "query": "Where are request IDs used across error responses and Prometheus tracing?", "category": "multi_page", "expected_doc_ids": ["errors/error-codes", "observability/request-tracing"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q47", "query": "How do we prevent sensitive credentials and PII from leaking in logs or Next.js clients?", "category": "multi_page", "expected_doc_ids": ["security/compliance-encryption", "sdk/typescript-sdk"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q48", "query": "How do role-based permissions affect cache keys and database failover procedures?", "category": "multi_page", "expected_doc_ids": ["caching/edge-cache", "internal/admin-incident-runbook"], "roles": ["public", "admin"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q49", "query": "How does streaming SSE handle concurrency limits and keepalive events?", "category": "multi_page", "expected_doc_ids": ["api/streaming-sse", "api/rate-limits"], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q50", "query": "How do I promote sandbox config and deploy with blue/green health checks?", "category": "multi_page", "expected_doc_ids": ["getting-started/environments", "deployments/zero-downtime", "cli/nimbus-cli"], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+
+    {"id": "q51", "query": "What is the pricing per GB for NimbusCloud Kubernetes GPU clusters?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q52", "query": "How do I configure GraphQL subscriptions in the Ruby SDK?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q53", "query": "What is the default root password for the local Docker Postgres container?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false},
+    {"id": "q54", "query": "Does NimbusCloud support HIPAA Business Associate Agreements on the Sandbox plan?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false},
+    {"id": "q55", "query": "What happened to the emergency break-glass key revocation endpoint?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "held_out", "generated": true, "reviewed": false, "notes": "Unanswerable for public role because admin runbook is restricted to admin role."},
+    {"id": "q56", "query": "How do I install the NimbusCloud desktop GUI app on macOS ARM64?", "category": "unanswerable", "expected_doc_ids": [], "roles": ["public"], "split": "dev", "generated": true, "reviewed": false}
+  ]
+}

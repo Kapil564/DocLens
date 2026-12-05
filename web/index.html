@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docs Search &amp; Grounded Answers | NimbusCloud</title>
+  <link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">RAG</span>
+        <span class="brand-name">NimbusCloud Docs Search</span>
+      </div>
+      <span class="header-meta">Hybrid Search + Grounded Citations</span>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-layout" tabindex="-1">
+    <h1 class="page-title">Search Documentation</h1>
+    <p class="page-subtitle">Ask a question or search exact error codes. Answers cite only retrieved documentation chunks.</p>
+
+    <form id="ask-form" class="search-form" novalidate>
+      <div class="search-row">
+        <label for="query-input" class="visually-hidden">Documentation question or search query</label>
+        <input
+          id="query-input"
+          name="query"
+          type="search"
+          required
+          maxlength="500"
+          autocomplete="off"
+          placeholder="e.g. How do I rotate API keys without downtime? or ERR_RATE_429"
+        >
+        <button id="ask-submit" type="submit" class="btn-primary">Ask Docs</button>
+      </div>
+
+      <div class="controls-row">
+        <div class="control-group">
+          <label for="mode-select">Retrieval mode</label>
+          <select id="mode-select" name="mode">
+            <option value="hybrid" selected>Hybrid (RRF)</option>
+            <option value="hybrid_rerank">Hybrid + Rerank</option>
+            <option value="keyword">Keyword Only</option>
+            <option value="dense">Dense Vector Only</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="role-select">Caller role</label>
+          <select id="role-select" name="role">
+            <option value="public" selected>public</option>
+            <option value="public,support">support</option>
+            <option value="public,admin">admin</option>
+          </select>
+        </div>
+      </div>
+    </form>
+
+    <section aria-labelledby="answer-heading" class="panel answer-panel">
+      <div class="panel-header">
+        <h2 id="answer-heading">Grounded Answer</h2>
+        <span id="status-pill" class="status-pill" aria-live="polite">Ready</span>
+      </div>
+
+      <div id="guardrail-banner" class="banner" hidden aria-live="polite"></div>
+      <div id="answer-body" class="answer-body" aria-live="polite">
+        <p class="muted">Enter a query above to stream a grounded answer with clickable source citations.</p>
+      </div>
+
+      <div id="citations-bar" class="citations-bar" hidden>
+        <span class="citations-label">Cited chunks:</span>
+        <div id="citation-chips" class="citation-chips"></div>
+      </div>
+
+      <div id="feedback-bar" class="feedback-bar" hidden>
+        <span class="feedback-prompt">Was this answer helpful?</span>
+        <button id="fb-up" type="button" class="btn-feedback" aria-pressed="false">Thumbs Up</button>
+        <button id="fb-down" type="button" class="btn-feedback" aria-pressed="false">Thumbs Down</button>
+        <span id="feedback-status" class="feedback-status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section aria-labelledby="sources-heading" class="panel sources-panel">
+      <div class="panel-header">
+        <h2 id="sources-heading">Retrieved Sources</h2>
+        <span id="sources-count" class="muted">0 chunks</span>
+      </div>
+      <ul id="sources-list" class="sources-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Retrieved document text is treated strictly as untrusted data. Role permissions are enforced in PostgreSQL prior to fusion.</p>
+    </div>
+  </footer>
+
+  <script src="/web/app.js" defer></script>
+</body>
+</html>

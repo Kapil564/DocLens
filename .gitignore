@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+node_modules/
+.pglite-data/
+*.egg-info/
+dist/
+build/
+eval/reports/*.json
+!eval/reports/.gitkeep
